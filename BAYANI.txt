@@ -1,0 +1,1 @@
+Loda app.py, requirements.txt da render.yaml a GitHub repository. Demo ne kawai; babu login mai tsaro ko bank integration. SQLite a free hosting na iya rasa bayanai bayan restart; persistent storage ko database na musamman zai zama dole kafin amfani na gaske.
